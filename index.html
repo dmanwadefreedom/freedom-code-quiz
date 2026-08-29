@@ -531,6 +531,10 @@
   <style>
     /* ═══ V3 ADDITIONS (same tokens as the base system) ═══ */
     .hero-actions .btn-o { padding: 16px 28px; }
+    .hero { padding: 72px 0 56px; }
+    .hero-body { font-size: 1.15rem; line-height: 1.7; }
+    .hero h1 { margin-bottom: 22px; }
+    .hero-actions { margin-bottom: 34px; }
     .breathe { padding: 150px 0 140px; }
     .br-box { text-align: center; padding: 56px 24px 48px; background: var(--glass); border: 1px solid var(--glass-border); border-radius: 28px; }
     .br-ring-wrap { position: relative; width: 240px; height: 240px; margin: 0 auto 36px; display: flex; align-items: center; justify-content: center; }
@@ -557,6 +561,17 @@
     .facts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 36px; max-width: 920px; margin: 0 auto; }
     .facts li { position: relative; padding-left: 22px; color: var(--text-d); font-size: 1.0625rem; line-height: 1.6; }
     .facts li::before { content: ''; position: absolute; left: 0; top: 0.65em; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); opacity: 0.8; }
+
+    /* ═══ TESTIMONIALS (verbatim from retreat videos) ═══ */
+    .hero-quote { margin: -20px 0 40px; padding: 14px 20px; border-left: 2px solid var(--gold); background: var(--glass); border-radius: 0 16px 16px 0; max-width: 560px; text-align: left; }
+    .hero-quote p { font-family: 'DM Serif Display', serif; font-style: italic; font-size: 1.1rem; color: var(--text); line-height: 1.5; }
+    .hero-quote cite, .testi cite { display: block; margin-top: 10px; font-style: normal; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-m); }
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 56px; }
+    .testi-grid.two { grid-template-columns: 1fr 1fr; max-width: 920px; margin: 32px auto 0; }
+    .testi { padding: 28px 26px; background: var(--glass); border: 1px solid var(--glass-border); border-radius: 18px; }
+    .testi p { font-family: 'DM Serif Display', serif; font-style: italic; font-size: 1.125rem; line-height: 1.55; color: var(--text); }
+    .testi p::before { content: 'C'; color: var(--gold); margin-right: 2px; }
+    @media (max-width: 1024px) { .testi-grid, .testi-grid.two { grid-template-columns: 1fr; } .hero-quote { margin: -8px auto 40px; } }
     .final .sub { position: relative; margin-top: 14px; font-size: 0.9rem; color: var(--text-d); }
     .final .sub a { color: var(--gold); text-decoration: underline; }
     @media (max-width: 1024px) { .story3 { grid-template-columns: 1fr; } .proof-photos { grid-template-columns: 1fr 1fr; } }
@@ -692,7 +707,7 @@
             <span class="line">You already know</span>
             <span class="line dim">what to do. So why can't you do it?</span>
           </h1>
-          <p class="hero-body r d2" style="margin-bottom:20px;">You set the goal, you start strong, and a few weeks in you just quietly stop. Then next month you do it again.<br><br>Willpower was never the problem. Under stress you run a loop you picked up as a kid, and that loop makes the call before you even get a vote. The quiz takes three minutes and tells you which one you're running. Then we start breaking it, one breath at a time.</p>
+          <p class="hero-body r d2" style="margin-bottom:20px;">You set the goal, you start strong, and a few weeks in you just quietly stop. Then next month you do it again.<br>Willpower was never the problem. Under stress you run a loop you picked up as a kid, and that loop makes the call before you even get a vote. Three minutes names yours, and then we start breaking it, one breath at a time.</p>
           <div class="hero-actions r d3">
             <a href="/a/" class="btn btn-g">
               Find Out What's Running You
@@ -700,6 +715,10 @@
             </a>
             <a href="#breathe" class="btn btn-o">Breathe first, 60 seconds</a>
             <span style="display:block;width:100%;font-size:0.9rem;color:var(--text-m);margin-top:10px;">Free. Three minutes. Your result and a 20-minute practice built for your loop land in your inbox.</span>
+          </div>
+          <div class="hero-quote r d3">
+            <p>I am a very scientific guy. I'm not the most spiritual person ever, but it really does something.</p>
+            <cite>Retreat guest, Reawakening</cite>
           </div>
           <div class="hero-stats r d4">
             <div class="hero-stat"><div class="val">12</div><div class="desc">Sold-out retreats</div></div>
@@ -833,7 +852,7 @@
         <p>No follower counts here. Just the rooms, the people, and the stuff I can actually back up.</p>
       </div>
       <div class="proof-photos">
-        <div class="photo-frame r d1"><img src="img/dylan-community.jpg" alt="Dylan Ewing at the center of a large community circle in an open-air pavilion" loading="lazy" style="object-position:50% 45%;"><div class="photo-cap">Community circle</div></div>
+        <div class="photo-frame r d1"><img src="img/dylan-community-wide.jpg" alt="Dylan Ewing at the center of a large community circle in an open-air pavilion" loading="lazy" style="object-position:50% 55%;"><div class="photo-cap">Community circle</div></div>
         <div class="photo-frame r d2"><img src="img/dylan-breathwork.jpg" alt="Dylan Ewing leading an outdoor group breathwork session" loading="lazy"><div class="photo-cap">Group breathwork</div></div>
         <div class="photo-frame r d3"><img src="img/dylan-meditation.jpg" alt="Dylan Ewing seated in meditation with a singing bowl and drum" loading="lazy" style="object-position:50% 62%;"><div class="photo-cap">Sound and breath</div></div>
       </div>
@@ -845,7 +864,11 @@
         <li>4 years as an advanced student with Dr. Joe Dispenza</li>
         <li>Certified in more than a dozen modalities: breathwork, meditation, hypnosis, energy healing</li>
       </ul>
-      <!-- TESTIMONIALS SLOT: Dylan has real ones to dig up. Nothing goes here until they are real and attributed. -->
+      <div class="testi-grid">
+        <div class="testi r d1"><p>I have constant chatter inside my head. Being in that space and just breathing in helped me collect myself and not think about anything. It helped me center myself, and it made me feel good knowing that I can do anything after the breathwork.</p><cite>Retreat guest, Reawakening</cite></div>
+        <div class="testi r d2"><p>It's difficult to do that alone. But when you are in a group, you lost the time, and then you are concentrated with yourself, with all these emotions, these vibrations, you can feel it. And you have this clarity in your head.</p><cite>Retreat guest, Reawakening</cite></div>
+        <div class="testi r d3"><p>It was magical. I would recommend this guy. He knows what he's doing. I feel so alive. I feel so healed. I feel so happy.</p><cite>Retreat guest, Reawakening</cite></div>
+      </div>
     </div>
   </section>
 

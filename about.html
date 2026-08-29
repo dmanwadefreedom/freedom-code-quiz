@@ -560,6 +560,17 @@
     .lcard .la { display: inline-flex; align-items: center; gap: 6px; color: var(--gold); font-size: 0.85rem; margin-top: 16px; letter-spacing: 0.04em; }
     .lcard .la svg { width: 14px; height: 14px; transition: transform 0.3s; }
     .lcard:hover .la svg { transform: translateX(4px); }
+
+    /* ═══ TESTIMONIALS (verbatim from retreat videos) ═══ */
+    .hero-quote { margin: -16px 0 44px; padding: 18px 22px; border-left: 2px solid var(--gold); background: var(--glass); border-radius: 0 16px 16px 0; max-width: 560px; text-align: left; }
+    .hero-quote p { font-family: 'DM Serif Display', serif; font-style: italic; font-size: 1.1rem; color: var(--text); line-height: 1.5; }
+    .hero-quote cite, .testi cite { display: block; margin-top: 10px; font-style: normal; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-m); }
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 56px; }
+    .testi-grid.two { grid-template-columns: 1fr 1fr; max-width: 920px; margin: 32px auto 0; }
+    .testi { padding: 28px 26px; background: var(--glass); border: 1px solid var(--glass-border); border-radius: 18px; }
+    .testi p { font-family: 'DM Serif Display', serif; font-style: italic; font-size: 1.125rem; line-height: 1.55; color: var(--text); }
+    .testi p::before { content: 'C'; color: var(--gold); margin-right: 2px; }
+    @media (max-width: 1024px) { .testi-grid, .testi-grid.two { grid-template-columns: 1fr; } .hero-quote { margin: -8px auto 40px; } }
     @media (max-width: 1024px) { .links-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 768px) {
       .about-hero { padding: 110px 0 24px; }
@@ -711,10 +722,19 @@
   <!-- ═══ GALLERY ═══ -->
   <section class="ct">
     <div class="gallery">
-      <div class="photo-frame"><img src="img/dylan-community.jpg" alt="Dylan Ewing seated at the center of a large community circle in an open-air pavilion" loading="lazy" style="object-position:50% 45%;"><div class="photo-cap">Community circle</div></div>
+      <div class="photo-frame"><img src="img/dylan-community-wide.jpg" alt="Dylan Ewing seated at the center of a large community circle in an open-air pavilion" loading="lazy" style="object-position:50% 55%;"><div class="photo-cap">Community circle</div></div>
+      <div class="photo-frame"><img src="img/dylan-retreat-hall.jpg" alt="Dylan Ewing leading a small retreat session in a bright hall with lanterns" loading="lazy" style="object-position:50% 60%;"><div class="photo-cap">Retreat session</div></div>
       <div class="photo-frame"><img src="img/dylan-meditation.jpg" alt="Dylan Ewing seated in meditation with a singing bowl and drum on a tropical veranda" loading="lazy" style="object-position:50% 62%;"><div class="photo-cap">Sound and breath</div></div>
       <div class="photo-frame"><img src="img/dylan-temple.jpg" alt="Dylan Ewing seated with a drum in a temple hall" loading="lazy" style="object-position:50% 38%;"><div class="photo-cap">Temple hall</div></div>
-      <div class="photo-frame"><img src="img/dylan-builder.jpg" alt="Dylan Ewing at a laptop under an umbrella in a tropical garden" loading="lazy" style="object-position:50% 55%;"><div class="photo-cap">Building from anywhere</div></div>
+    </div>
+  </section>
+
+  <!-- ═══ IN THEIR WORDS ═══ -->
+  <section class="ct" style="padding-bottom:120px;">
+    <div class="label r" style="justify-content:center;">In their words</div>
+    <div class="testi-grid two">
+      <div class="testi r d1"><p>I am a very scientific guy. I'm not the most spiritual person ever, but it really does something when people pray with you, when people give their love to you. You can really feel the consciousness that's flowing right into you.</p><cite>Retreat guest, Reawakening</cite></div>
+      <div class="testi r d2"><p>The energy just kept on building and building and building. You could really feel it coming up from your toes, up to your hands and up to your head.</p><cite>Retreat guest, Reawakening</cite></div>
     </div>
   </section>
 
