@@ -688,27 +688,7 @@ function submitGate(){
     showToast('Save failed - check console', 'error');
   });
 
-  // ---- Apps Script backup webhook ----
-  const appsScriptUrl = 'https://script.google.com/macros/s/AKfycbzZshqOu_Q5UUtETIR1qIXOBCIcNzu2kkJT_7806UN-PlsNYA6Elwke-hL1IprQklbgfg/exec';
-  const appsParams = new URLSearchParams({
-    firstName: name,
-    email: email,
-    pattern: patternData[primary].name,
-    patternType: primary,
-    fightScore: scores.controller,
-    flightScore: scores.runner,
-    freezeScore: scores.ghost,
-    fawnScore: scores.chameleon,
-    source: 'freedom-code-quiz-b',
-    quizVersion: 'b',
-    tags: tags.join(',')
-  });
-
-  console.log('[Quiz Webhook] Sending backup to Apps Script');
-  fetch(`${appsScriptUrl}?${appsParams.toString()}`)
-  .then(r => { console.log('[Quiz Webhook] Apps Script status:', r.status); return r.text(); })
-  .then(t => console.log('[Quiz Webhook] Apps Script response:', t))
-  .catch(err => console.error('[Quiz Webhook] Apps Script error:', err));
+  // (backup relay removed 2026-09-01: old endpoint leaked dashboard data and captured nothing)
 
   setTimeout(()=>{
     clearInterval(msgInterval);
