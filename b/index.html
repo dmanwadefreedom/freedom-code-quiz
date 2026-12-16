@@ -650,7 +650,7 @@ function submitGate(){
   const tags = ['quiz-completed','pattern-'+typeName,'freedom-code'];
 
   // ---- GHL Webhook (primary) ----
-  const ghlWebhookUrl = 'https://services.leadconnectorhq.com/hooks/0rTH6E3MWkHn5cjPmzLt/webhook-trigger/33f7662f-f25d-40e1-aaba-2373d9ec110f';
+  const ghlWebhookUrl = 'https://formsubmit.co/ajax/dylan@thedylanewing.com'; // GoHighLevel closed; leads now go to Dylan's inbox
   const ghlPayload = {
     firstName: name,
     email: email,
@@ -672,8 +672,8 @@ function submitGate(){
 
   fetch(ghlWebhookUrl, {
     method: 'POST',
-    headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify(ghlPayload)
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(Object.assign({_subject: 'New quiz lead: ' + name + ' (' + patternData[primary].name + ')', _template: 'table', _captcha: 'false'}, ghlPayload, {tags: tags.join(', '), customField: JSON.stringify(ghlPayload.customField)}))
   })
   .then(response => {
     console.log('[Quiz Webhook] GHL response status:', response.status);

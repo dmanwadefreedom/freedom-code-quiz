@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free 10-Minute Breath · Dylan Ewing</title>
+  <meta name="description" content="A free 10-minute guided breath from Dylan Ewing. Press play and breathe with me. More energy, more calm, in 10 minutes.">
+  <link rel="canonical" href="https://thedylanewing.com/breathe/">
+  <meta property="og:title" content="Free 10-Minute Breath · Dylan Ewing">
+  <meta property="og:description" content="I almost died 4 times in four months. This is the breath I come back to. Free, 10 minutes.">
+  <meta property="og:url" content="https://thedylanewing.com/breathe/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://thedylanewing.com/img/dylan-breathwork.jpg">
+  <meta property="og:site_name" content="Dylan Ewing">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg:#0a0908; --bg-2:#12100e; --gold:#c8a45c; --gold-l:#d9c07a; --text:#e8e0d4; --text-d:#9a9590; --text-m:#6a6560; --white:#fff; --line:rgba(200,164,92,0.18); }
+    body { font-family:'DM Sans',-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased; }
+    h1, h2 { font-family:'DM Serif Display',serif; font-weight:400; line-height:1.12; color:var(--white); }
+    h1 em, h2 em { color:var(--gold); font-style:italic; }
+    a { color:var(--gold); }
+    .wrap { max-width:1040px; margin:0 auto; padding:28px 22px 60px; }
+    .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:36px; }
+    .logo { font-family:'DM Serif Display',serif; font-size:1.2rem; color:var(--white); text-decoration:none; }
+    .grid { display:grid; grid-template-columns:1fr; gap:32px; align-items:center; }
+    @media (min-width:860px) { .grid { grid-template-columns:1.05fr 0.95fr; gap:56px; } }
+    .label { display:inline-flex; align-items:center; gap:10px; font-size:0.8rem; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:18px; }
+    .label::before { content:''; width:24px; height:1px; background:var(--gold); opacity:0.6; }
+    h1 { font-size:clamp(2.3rem,6vw,3.4rem); margin-bottom:18px; }
+    .lead { font-size:1.12rem; color:var(--text-d); margin-bottom:10px; }
+    .lead strong { color:var(--text); font-weight:600; }
+    .photo { border-radius:22px; overflow:hidden; border:1px solid var(--line); aspect-ratio:4/5; background:var(--bg-2); }
+    .photo img { width:100%; height:100%; object-fit:cover; display:block; }
+    .card { margin-top:26px; background:rgba(255,255,255,0.03); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    label.f { display:block; font-size:0.85rem; color:var(--text-d); margin:0 0 6px; }
+    input[type=text], input[type=email] { width:100%; padding:15px 16px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:#141210; color:var(--white); font:inherit; font-size:1rem; margin-bottom:14px; }
+    input:focus { outline:none; border-color:var(--gold); }
+    button { width:100%; padding:17px; border:0; border-radius:100px; background:var(--gold); color:#0a0908; font:inherit; font-weight:700; font-size:1.05rem; cursor:pointer; }
+    button:hover { background:var(--gold-l); }
+    button:disabled { opacity:0.6; cursor:wait; }
+    .fine { font-size:0.82rem; color:var(--text-m); margin-top:12px; text-align:center; }
+    .err { display:none; color:#e08a74; font-size:0.9rem; margin-bottom:10px; }
+    .points { list-style:none; margin:22px 0 0; }
+    .points li { padding-left:26px; position:relative; margin-bottom:8px; color:var(--text-d); }
+    .points li::before { content:'✓'; position:absolute; left:0; color:var(--gold); font-weight:700; }
+    .safety { max-width:1040px; margin:0 auto; padding:0 22px 40px; font-size:0.8rem; color:var(--text-m); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top"><a class="logo" href="/">Dylan Ewing</a></div>
+    <div class="grid">
+      <div>
+        <div class="label">Free 10-minute breath</div>
+        <h1>Feel <em>alive</em> again in 10 minutes.</h1>
+        <p class="lead"><strong>I almost died 4 times in four months. I saw the other side.</strong></p>
+        <p class="lead">This is the breath I come back to when my head won't slow down. Find a quiet spot, press play, and breathe with me.</p>
+        <ul class="points">
+          <li>10 minutes. No experience needed.</li>
+          <li>For more energy and more calm.</li>
+          <li>Free. No card.</li>
+        </ul>
+        <div class="card">
+          <form id="optin" novalidate>
+            <div class="err" id="err">Please add your first name and a real email.</div>
+            <label class="f" for="name">First name</label>
+            <input type="text" id="name" name="name" autocomplete="given-name" required>
+            <label class="f" for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <button type="submit" id="btn">Send me the breath</button>
+            <p class="fine">You'll get the breath on the next page. I'll also send you a note now and then. Leave any time.</p>
+          </form>
+        </div>
+      </div>
+      <div class="photo"><img src="/img/dylan-breathwork.jpg" alt="Dylan Ewing leading a group breathwork session outdoors"></div>
+    </div>
+  </div>
+  <p class="safety">Breathwork is not for pregnancy, epilepsy or serious heart conditions without a doctor's okay. This is a wellness practice, not medical care.</p>
+  <script>
+  (function(){
+    var form = document.getElementById('optin');
+    var btn = document.getElementById('btn');
+    var err = document.getElementById('err');
+    var params = new URLSearchParams(location.search);
+    var src = params.get('src') || params.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct');
+    function go(){ location.href = '/breathe/thanks/'; }
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = form.name.value.trim();
+      var email = form.email.value.trim();
+      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.style.display = 'block'; return; }
+      err.style.display = 'none';
+      btn.disabled = true; btn.textContent = 'One second...';
+      var done = false; function finish(){ if (!done) { done = true; go(); } }
+      setTimeout(finish, 4000);
+      fetch('https://formsubmit.co/ajax/dylan@thedylanewing.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ _subject: 'New free-breath sign-up: ' + name, _template: 'table', _captcha: 'false', name: name, email: email, list: 'free-breath', source: src })
+      }).then(finish, finish);
+    });
+  })();
+  </script>
+</body>
+</html>

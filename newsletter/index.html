@@ -203,15 +203,16 @@
     btn.textContent = 'Subscribing...';
     btn.disabled = true;
 
-    var webhookUrl = 'https://services.leadconnectorhq.com/hooks/0rTH6E3MWkHn5cjPmzLt/webhook-trigger/33f7662f';
+    var webhookUrl = 'https://formsubmit.co/ajax/dylan@thedylanewing.com'; // GoHighLevel closed
 
     fetch(webhookUrl, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
+        _subject: 'New newsletter sign-up: ' + firstName, _template: 'table', _captcha: 'false',
         firstName: firstName,
         email: email,
-        tags: ['deeper-wisdom-subscriber'],
+        tags: 'deeper-wisdom-subscriber',
         source: 'newsletter-page'
       })
     })
